@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Blog oficial y portal editorial de CENIGRAF - Centro para la Industria de la Comunicación Gráfica, SENA Regional Distrito Capital.">
+  <meta property="og:title" content="CENIGRAF | Blog e Innovación en Comunicación Gráfica - SENA">
+  <meta property="og:description"
+    content="Noticias, eventos, formación, preprensa, diseño e industria gráfica del Centro para la Industria de la Comunicación Gráfica SENA.">
+  <meta property="og:type" content="website">
+  <title>CENIGRAF | Blog · Centro para la Industria de la Comunicación Gráfica</title>
+
+  <!-- Tipografía editorial y técnica -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <!-- Barra cromática institucional SENA -->
+  <div class="cmyk-strip" aria-hidden="true"></div>
+
+  <!-- Enlace de salto para accesibilidad -->
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- CABECERA INSTITUCIONAL -->
+  <header class="site-header" id="inicio">
+    <div class="top-strip">
+      <div class="container top-strip-inner">
+        <div class="top-strip-meta">
+          <span>Servicio Nacional de Aprendizaje · <strong>SENA</strong></span>
+          <span class="sep" aria-hidden="true">•</span>
+          <span>Regional Distrito Capital · Bogotá D. C.</span>
+        </div>
+        <div class="top-strip-actions">
+          <span class="edition-badge">Edición Digital · 2026</span>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar entre tema claro y oscuro"
+            title="Cambiar tema">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41">
+              </path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="theme-label">Modo oscuro</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="brand-row container">
+      <a class="brand-link" href="#inicio" aria-label="Inicio SENA CENIGRAF">
+        <div class="brand-mark brand-mark-sena">
+          <img src="./imagenes/logo-sena.png" alt="Logo oficial del SENA">
+        </div>
+        <div class="brand-copy">
+          <p class="eyebrow">Centro para la Industria de la Comunicación Gráfica</p>
+          <div class="brand-title-row">
+            <h1>CENIGRAF</h1>
+            <span class="brand-pill">Blog Editorial</span>
+          </div>
+        </div>
+      </a>
+
+      <div class="brand-right">
+        <div class="brand-cmyk-dots" aria-hidden="true" title="Paleta Institucional SENA">
+          <span class="dot dot-v" title="Verde SENA"></span>
+          <span class="dot dot-vo" title="Verde Oscuro"></span>
+          <span class="dot dot-ac" title="Azul Claro"></span>
+          <span class="dot dot-vi" title="Violeta"></span>
+          <span class="dot dot-am" title="Amarillo"></span>
+        </div>
+        <div class="brand-mark brand-mark-cenigraf">
+          <img src="./imagenes/logo-cenigraf.png" alt="Logo de CENIGRAF">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVEGACIÓN PRINCIPAL -->
+  <nav class="main-nav" aria-label="Navegación principal">
+    <div class="container nav-inner">
+      <button class="mobile-menu-button" id="mobile-menu-button" type="button" aria-expanded="false"
+        aria-controls="main-menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"
+          aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+        </svg>
+        <span>Menú</span>
+      </button>
+
+      <ul class="menu" id="main-menu">
+        <li><a class="is-active" href="#inicio">Inicio</a></li>
+        <li class="has-submenu">
+          <a href="#noticias" aria-haspopup="true">Conoce el Centro <span class="chevron"
+              aria-hidden="true">▾</span></a>
+          <ul class="submenu">
+            <li><a href="#" data-info-key="quienes-somos">Quiénes somos</a></li>
+            <li><a href="#" data-info-key="directorio">Directorio empresarial</a></li>
+            <li><a href="#" data-info-key="biblioteca">Biblioteca CENIGRAF</a></li>
+            <li><a href="#" data-info-key="valores">Nuestros valores</a></li>
+          </ul>
+        </li>
+        <li class="has-submenu">
+          <a href="#noticias" aria-haspopup="true">Programas <span class="chevron" aria-hidden="true">▾</span></a>
+          <ul class="submenu">
+            <li><a href="#" data-filter-cat="Formación">Oferta educativa</a></li>
+            <li><a href="#" data-info-key="cursos-complementarios">Cursos complementarios</a></li>
+            <li><a href="#" data-info-key="bilinguismo">Bilingüismo</a></li>
+          </ul>
+        </li>
+        <li><a href="#" data-info-key="aprendices">Aprendices</a></li>
+        <li><a href="#" data-info-key="egresados">Egresados</a></li>
+        <li><a href="#" data-info-key="calidad">Calidad y SIGA</a></li>
+        <li class="has-submenu">
+          <a href="#accesos-rapidos" aria-haspopup="true">Servicios <span class="chevron"
+              aria-hidden="true">▾</span></a>
+          <ul class="submenu">
+            <li><a href="#" data-info-key="contrato-aprendizaje">Contrato de aprendizaje</a></li>
+            <li><a href="#" data-info-key="certificacion">Certificación de competencias</a></li>
+            <li><a href="#" data-info-key="desarrollo-empresarial">Centro de desarrollo empresarial</a></li>
+          </ul>
+        </li>
+        <li><a href="#" data-filter-cat="Tecnología">Servicios tecnológicos</a></li>
+        <li><a href="#contacto">Contáctenos</a></li>
+      </ul>
+
+      <button class="nav-search-trigger" id="nav-search-trigger" type="button" aria-label="Ir al buscador del blog">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
+          aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m20 20-3.5-3.5" stroke-linecap="round"></path>
+        </svg>
+        <span>Buscar</span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="contenido-principal">
+    <!-- SLIDER / BANNER EDITORIAL PRINCIPAL -->
+    <section class="hero-wrapper container" aria-label="Destacados editoriales">
+      <div class="hero-slider" id="hero-slider">
+        <div class="hero-slides" id="hero-slides">
+          <!-- Slide 1 -->
+          <article class="hero-slide is-active" data-slide="0">
+            <div class="hero-copy">
+              <span class="section-kicker">Centro de formación · SENA</span>
+              <h2>Ideas que transforman<br>la industria gráfica</h2>
+              <p>Formación titulada, innovación en preprensa, diseño editorial, empaques y tecnología de impresión para
+                el sector gráfico colombiano.</p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#noticias">Explorar publicaciones</a>
+                <button class="button button-outline" type="button" data-open-post="1">Leer destacado →</button>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <div class="hero-graphic-card">
+                <div class="reg-mark reg-tl">+</div>
+                <div class="reg-mark reg-tr">+</div>
+                <div class="reg-mark reg-bl">+</div>
+                <div class="reg-mark reg-br">+</div>
+                <div class="swatch-stack">
+                  <span style="background:#39A900">Verde</span>
+                  <span style="background:#50E5F9; color:#00304D">Azul Claro</span>
+                  <span style="background:#71277A">Violeta</span>
+                  <span style="background:#FDC300; color:#00304D">Amarillo</span>
+                </div>
+                <div class="hero-graphic-copy">
+                  <span class="mono-tag">PLIEGO · 01 / 2026</span>
+                  <strong>Diseño · Preprensa · Producción</strong>
+                  <small>Laboratorios especializados Regional Distrito Capital</small>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="hero-slide" data-slide="1">
+            <div class="hero-copy">
+              <span class="section-kicker">Evento Anual · Creatividad</span>
+              <h2>XII GRAFOS:<br>ideas que cobran vida</h2>
+              <p>Revive las muestras de diseño editorial, ilustración, fotografía, animación y proyectos productivos
+                creados por nuestros aprendices.</p>
+              <div class="hero-actions">
+                <button class="button button-primary" type="button" data-open-post="2">Ver crónica del evento</button>
+                <a class="button button-outline" href="#agenda">Ver agenda →</a>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <div class="hero-graphic-card hero-graphic-alt">
+                <div class="poster-rings"></div>
+                <div class="hero-graphic-copy">
+                  <span class="mono-tag">FESTIVAL · XII EDICIÓN</span>
+                  <strong>+45 Proyectos Gráficos Expuestos</strong>
+                  <small>Talento SENA en comunicación visual y medios impresos</small>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3 -->
+          <article class="hero-slide" data-slide="2">
+            <div class="hero-copy">
+              <span class="section-kicker">Convocatoria abierta · 2027</span>
+              <h2>Inscríbete y construye<br>tu futuro creativo</h2>
+              <p>Conoce nuestros tecnólogos y técnicos en Producción Gráfica, Diseño para la Comunicación, Animación 3D
+                y Preprensa Digital.</p>
+              <div class="hero-actions">
+                <button class="button button-primary" type="button" data-open-post="3">Ver oferta educativa</button>
+                <button class="button button-outline" type="button" data-info-key="inscripciones">Guía de inscripción
+                  →</button>
+              </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+              <div class="hero-graphic-card hero-graphic-green">
+                <div class="hero-graphic-copy">
+                  <span class="mono-tag">ADMISIÓN · SOFIA PLUS / ZAJUNA</span>
+                  <strong>Formación 100% Gratuita y Pertinente</strong>
+                  <small>Jornadas diurna, nocturna y fin de semana</small>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Controles del Slider -->
+        <div class="hero-controls">
+          <div class="hero-dots" role="tablist" aria-label="Diapositivas del banner">
+            <button class="hero-dot is-active" type="button" data-slide-to="0" aria-label="Diapositiva 1"
+              aria-selected="true"></button>
+            <button class="hero-dot" type="button" data-slide-to="1" aria-label="Diapositiva 2"
+              aria-selected="false"></button>
+            <button class="hero-dot" type="button" data-slide-to="2" aria-label="Diapositiva 3"
+              aria-selected="false"></button>
+          </div>
+          <div class="hero-arrows">
+            <button class="hero-arrow" id="hero-prev" type="button" aria-label="Diapositiva anterior">←</button>
+            <button class="hero-arrow" id="hero-next" type="button" aria-label="Siguiente diapositiva">→</button>
+          </div>
+        </div>
+        <div class="hero-progress" aria-hidden="true"><span id="hero-progress-bar"></span></div>
+      </div>
+    </section>
+
+    <!-- BOTONERA DE ACCESOS RÁPIDOS -->
+    <section class="quick-access container" id="accesos-rapidos" aria-label="Accesos rápidos">
+      <button class="quick-card" type="button" data-info-key="inscripciones">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M5 12h14" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="quick-label">Inscripciones</span>
+        <small class="quick-sub">Oferta y fechas</small>
+      </button>
+
+      <button class="quick-card" type="button" data-info-key="contrato-aprendizaje">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="16" rx="2" />
+            <path d="M7 9h10M7 13h6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="quick-label">Contrato de aprendizaje</span>
+        <small class="quick-sub">SGVA y empresas</small>
+      </button>
+
+      <button class="quick-card" type="button" data-info-key="etapa-productiva">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m5 12 4.5 4.5L19 7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="quick-label">Etapa productiva</span>
+        <small class="quick-sub">Seguimiento y modalidades</small>
+      </button>
+
+      <button class="quick-card" type="button" data-info-key="certificacion">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z" />
+            <path d="m8.2 13.8-1.2 7.2 5-3 5 3-1.2-7.2" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="quick-label">Certificación</span>
+        <small class="quick-sub">Competencias laborales</small>
+      </button>
+
+      <button class="quick-card" type="button" data-info-key="certificate">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+            <path d="M14 2v6h6M9 15l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="quick-label">Certifícate</span>
+        <small class="quick-sub">Descarga de diplomas</small>
+      </button>
+
+      <button class="quick-card" type="button" data-info-key="circulares">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="quick-label">Circulares</span>
+        <small class="quick-sub">Normativa y avisos</small>
+      </button>
+    </section>
+
+    <!-- CONTENIDO DEL BLOG Y COLUMNA LATERAL -->
+    <div class="content-layout container" id="noticias">
+      <section class="post-column" aria-label="Artículos y noticias del blog">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">Actualidad institucional · Revista Digital</span>
+            <h2>Noticias y publicaciones</h2>
+          </div>
+          <span class="results-counter" id="results-counter" aria-live="polite">Mostrando 6 publicaciones</span>
+        </div>
+
+        <!-- BARRA DE BÚSQUEDA Y FILTROS DEL BLOG -->
+        <div class="blog-toolbar" role="search" aria-label="Filtrar publicaciones del blog">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5" stroke-linecap="round"></path>
+            </svg>
+            <input type="search" id="blog-search"
+              placeholder="Buscar noticias, temas, etiquetas (ej. GRAFOS, CMYK, oferta)..." autocomplete="off">
+            <button type="button" id="clear-search" class="clear-search-btn" hidden
+              aria-label="Limpiar búsqueda">✕</button>
+          </div>
+
+          <div class="filter-pills" id="category-filters" role="group" aria-label="Filtrar por categoría">
+            <button class="filter-pill is-active" type="button" data-category="Todas">Todas</button>
+            <button class="filter-pill" type="button" data-category="Comunidad CENIGRAF">Comunidad</button>
+            <button class="filter-pill" type="button" data-category="Eventos">Eventos</button>
+            <button class="filter-pill" type="button" data-category="Formación">Formación</button>
+            <button class="filter-pill" type="button" data-category="Tecnología">Tecnología</button>
+            <button class="filter-pill" type="button" data-category="Industria Gráfica">Industria Gráfica</button>
+            <button class="filter-pill filter-pill-saved" type="button" data-category="__saved__">
+              ★ Guardados (<span id="saved-count">0</span>)
+            </button>
+          </div>
+
+          <div class="active-tag-banner" id="active-tag-banner" hidden>
+            <span>Filtrando por etiqueta: <strong id="active-tag-label"></strong></span>
+            <button type="button" id="clear-tag-btn">Quitar etiqueta ✕</button>
+          </div>
+        </div>
+
+        <!-- ARTÍCULO DESTACADO (renderizado dinámico / progresivo) -->
+        <div id="featured-post-slot"></div>
+
+        <!-- GRILLA DE ARTÍCULOS -->
+        <div class="post-grid" id="post-grid"></div>
+
+        <!-- ESTADO VACÍO -->
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true">⌕</div>
+          <h3>No encontramos publicaciones con ese criterio</h3>
+          <p>Intenta con otra palabra clave o limpia los filtros activos para ver todo el contenido editorial.</p>
+          <button class="button button-primary" type="button" id="reset-filters-btn">Mostrar todas las
+            publicaciones</button>
+        </div>
+      </section>
+
+      <!-- COLUMNA LATERAL -->
+      <aside class="sidebar" aria-label="Información complementaria y herramientas">
+        <!-- Subdirección -->
+        <section class="sidebar-card profile-card">
+          <div class="profile-banner" aria-hidden="true">
+            <svg viewBox="0 0 280 120" fill="none" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="subGrad" x1="0" y1="0" x2="280" y2="120" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#00304D" />
+                  <stop offset="1" stop-color="#007832" />
+                </linearGradient>
+              </defs>
+              <rect width="280" height="120" fill="url(#subGrad)" />
+              <circle cx="235" cy="25" r="55" fill="#50E5F9" fill-opacity="0.16" />
+              <circle cx="40" cy="110" r="45" fill="#39A900" fill-opacity="0.28" />
+              <g transform="translate(108, 22)">
+                <circle cx="32" cy="32" r="30" fill="#FFFFFF" fill-opacity="0.16" stroke="#50E5F9" stroke-width="1.5" />
+                <circle cx="32" cy="24" r="10" fill="#FFFFFF" />
+                <path d="M14 50c3.5-8.5 10.5-12 18-12s14.5 3.5 18 12" fill="#FFFFFF" />
+              </g>
+            </svg>
+          </div>
+          <span class="section-kicker">Dirección del centro</span>
+          <h3>Subdirección CENIGRAF</h3>
+          <p>Liderazgo académico y tecnológico al servicio de los aprendices y empresarios de la industria gráfica en
+            Bogotá.</p>
+          <button class="text-link link-button" type="button" data-info-key="subdireccion">Ver perfil e información
+            →</button>
+        </section>
+
+        <!-- Agenda de próximos eventos -->
+        <section class="sidebar-card agenda-card" id="agenda">
+          <div class="card-header-inline">
+            <h3>Agenda CENIGRAF</h3>
+            <span class="mini-badge">Próximos</span>
+          </div>
+          <ul class="agenda-list">
+            <li>
+              <div class="agenda-date"><span>DIC</span><strong>18</strong></div>
+              <div>
+                <strong>Jornada de Inducción 2027-I</strong>
+                <small>Auditorio Principal · 8:00 a. m.</small>
+              </div>
+            </li>
+            <li>
+              <div class="agenda-date"><span>ENE</span><strong>22</strong></div>
+              <div>
+                <strong>Taller: Gestión del Color ICC</strong>
+                <small>Lab. Preprensa · Inscripción previa</small>
+              </div>
+            </li>
+            <li>
+              <div class="agenda-date"><span>FEB</span><strong>06</strong></div>
+              <div>
+                <strong>Feria de Etapa Productiva</strong>
+                <small>Empresas del sector gráfico</small>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Etiquetas populares -->
+        <section class="sidebar-card tags-card">
+          <h3>Temas populares</h3>
+          <div class="tag-cloud" id="tag-cloud">
+            <!-- Generado dinámicamente desde JS -->
+          </div>
+        </section>
+
+        <!-- Boletín informativo -->
+        <section class="sidebar-card newsletter-card">
+          <span class="section-kicker">Boletín mensual</span>
+          <h3>Recibe lo mejor del blog</h3>
+          <p>Convocatorias, crónicas de eventos y novedades tecnológicas directo en tu correo.</p>
+          <form id="newsletter-form" class="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletter-email">Correo electrónico</label>
+            <input type="email" id="newsletter-email" placeholder="tu.correo@misena.edu.co" required>
+            <button type="submit" class="button button-primary">Suscribirme</button>
+          </form>
+          <small class="newsletter-note" id="newsletter-status"></small>
+        </section>
+
+        <!-- Servicios SENA -->
+        <section class="sidebar-card">
+          <h3>Servicios SENA</h3>
+          <ul class="sidebar-links">
+            <li><button type="button" class="sidebar-link-btn" data-info-key="quienes-somos">Sobre la entidad <span
+                  aria-hidden="true">→</span></button></li>
+            <li><button type="button" class="sidebar-link-btn" data-info-key="servicios-entidad">Servicios de la entidad
+                <span aria-hidden="true">→</span></button></li>
+            <li><button type="button" class="sidebar-link-btn" data-info-key="inscripciones">Inscripciones <span
+                  aria-hidden="true">→</span></button></li>
+            <li><button type="button" class="sidebar-link-btn" data-info-key="bilinguismo">Cursos de inglés <span
+                  aria-hidden="true">→</span></button></li>
+            <li><button type="button" class="sidebar-link-btn" data-info-key="ape">Agencia Pública de Empleo <span
+                  aria-hidden="true">→</span></button></li>
+            <li><button type="button" class="sidebar-link-btn" data-info-key="biblioteca">Sistema de bibliotecas <span
+                  aria-hidden="true">→</span></button></li>
+          </ul>
+        </section>
+
+        <!-- De interés -->
+        <section class="sidebar-card interest-card">
+          <h3>De interés</h3>
+          <button type="button" class="sidebar-link-btn" data-info-key="planeta-mag">Revista Planeta Mag <span
+              aria-hidden="true">↗</span></button>
+          <button type="button" class="sidebar-link-btn" data-info-key="renta-joven">Renta Joven <span
+              aria-hidden="true">↗</span></button>
+          <button type="button" class="sidebar-link-btn" data-info-key="quienes-somos">Nuestro Centro <span
+              aria-hidden="true">↗</span></button>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer" id="contacto">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">SENA · CENIGRAF</div>
+        <h2>Centro para la Industria de la Comunicación Gráfica</h2>
+        <p>Regional Distrito Capital · Bogotá D. C., Colombia. Formando el talento creativo y técnico que impulsa las
+          artes gráficas.</p>
+        <div class="footer-cmyk-pills" aria-hidden="true">
+          <span>Preprensa</span>
+          <span>Diseño</span>
+          <span>Impresión</span>
+          <span>Multimedia</span>
+        </div>
+      </div>
+
+      <div>
+        <h3>Contacto y Atención</h3>
+        <p><strong>Dirección:</strong> Cra. 32 #15-80 · Bogotá</p>
+        <p><strong>Teléfono:</strong> (601) 546 1500</p>
+        <p><strong>Horario:</strong> Lunes a viernes · 7:00 a. m. – 8:00 p. m.</p>
+        <p><strong>Sábados:</strong> 7:00 a. m. – 1:00 p. m.</p>
+      </div>
+
+      <div>
+        <h3>Enlaces rápidos</h3>
+        <a href="#noticias">Blog y noticias</a>
+        <a href="#accesos-rapidos">Accesos rápidos</a>
+        <button type="button" class="footer-link-btn" data-info-key="inscripciones">Oferta educativa</button>
+        <button type="button" class="footer-link-btn" data-info-key="biblioteca">Biblioteca CENIGRAF</button>
+        <button type="button" class="footer-link-btn" data-info-key="directorio">Directorio empresarial</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Servicio Nacional de Aprendizaje SENA · CENIGRAF · Blog Editorial</span>
+    </div>
+  </footer>
+
+  <!-- BOTÓN VOLVER ARRIBA -->
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Volver arriba" hidden>↑</button>
+
+  <!-- MODAL LECTOR DE ARTÍCULOS -->
+  <div class="modal-backdrop" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-article-title"
+    hidden>
+    <div class="modal-dialog modal-article">
+      <div class="reading-progress-track" aria-hidden="true">
+        <div class="reading-progress-bar" id="modal-reading-progress"></div>
+      </div>
+
+      <div class="modal-topbar">
+        <span class="post-category" id="modal-article-category">Categoría</span>
+        <button class="modal-close" id="close-article-modal" type="button" aria-label="Cerrar artículo">✕</button>
+      </div>
+
+      <div class="modal-scroll-body" id="modal-scroll-body">
+        <div class="modal-hero-art" id="modal-article-art" aria-hidden="true"></div>
+
+        <header class="modal-article-header">
+          <h2 id="modal-article-title">Título del artículo</h2>
+          <div class="modal-article-meta">
+            <span id="modal-article-date">Fecha</span>
+            <span aria-hidden="true">·</span>
+            <span id="modal-article-readtime">4 min</span>
+            <span aria-hidden="true">·</span>
+            <span id="modal-article-author">Autor</span>
+          </div>
+          <div class="modal-tags" id="modal-article-tags"></div>
+        </header>
+
+        <div class="modal-article-body" id="modal-article-body"></div>
+
+        <footer class="modal-article-footer">
+          <div class="modal-reactions">
+            <button type="button" class="action-chip" id="modal-like-btn">
+              <span>👏 Me gustó</span>
+              <strong id="modal-like-count">0</strong>
+            </button>
+            <button type="button" class="action-chip" id="modal-bookmark-btn">
+              <span id="modal-bookmark-label">☆ Guardar</span>
+            </button>
+            <button type="button" class="action-chip" id="modal-share-btn">
+              <span>🔗 Copiar enlace</span>
+            </button>
+          </div>
+
+          <div class="modal-prev-next">
+            <button type="button" class="nav-article-btn" id="modal-prev-post">← Artículo anterior</button>
+            <button type="button" class="nav-article-btn" id="modal-next-post">Siguiente artículo →</button>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE INFORMACIÓN INSTITUCIONAL / ACCESOS RÁPIDOS -->
+  <div class="modal-backdrop" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title" hidden>
+    <div class="modal-dialog modal-info">
+      <div class="modal-topbar">
+        <span class="post-category" id="info-modal-kicker">Información CENIGRAF</span>
+        <button class="modal-close" id="close-info-modal" type="button" aria-label="Cerrar ventana">✕</button>
+      </div>
+      <div class="modal-info-body">
+        <h2 id="info-modal-title">Título</h2>
+        <div id="info-modal-content"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTIFICACIONES TOAST -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./scrip.js" defer></script>
+</body>
+
+</html>
